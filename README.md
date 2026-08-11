@@ -1,2 +1,3 @@
 # Lvxnrr.github.io
-Im trying my best
+- New to github
+- Trying my best :)
